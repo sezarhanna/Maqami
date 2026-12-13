@@ -1,0 +1,16 @@
+# One command starts the whole system locally:  docker compose up --build
+# Then open http://localhost:8080
+services:
+  api:
+    build: ./api
+    environment:
+      MAQAMI_ENVIRONMENT: local-docker
+    ports:
+      - "8000:8000"
+
+  web:
+    build: ./web
+    depends_on:
+      - api
+    ports:
+      - "8080:8080"
