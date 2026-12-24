@@ -1,0 +1,13 @@
+:root {
+  font-family: 'Noto Naskh Arabic', 'Geeza Pro', system-ui, sans-serif;
+  color: #1d1a16;
+  background: #f6f1e8;
+}
+body { margin: 0; }
+.shell { max-width: 40rem; margin: 15vh auto; padding: 0 1.5rem; text-align: center; }
+h1 { font-size: 4rem; margin: 0; }
+.subtitle { direction: ltr; opacity: 0.7; }
+.status { margin-top: 3rem; direction: ltr; font-family: ui-monospace, monospace; }
+.dot { display: inline-block; width: 0.6rem; height: 0.6rem; border-radius: 50%; margin-inline-end: 0.4rem; }
+.dot.ok { background: #2f8f4e; }
+.dot.bad { background: #b3261e; }
